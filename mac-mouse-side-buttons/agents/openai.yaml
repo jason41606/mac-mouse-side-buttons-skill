@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mac Mouse Side Buttons"
+  short_description: "Fix macOS mouse side-button navigation"
+  default_prompt: "Use $mac-mouse-side-buttons to make my mouse side buttons work across macOS apps."
